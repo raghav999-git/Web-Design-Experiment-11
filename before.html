@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Unoptimized Page</title>
+<style>
+  body { font-family: Arial; background: #f4f4f4; padding: 30px; }
+  h1 { color: #333; font-size: 40px; }
+  p { color: #555; font-size: 18px; line-height: 1.8; }
+  .card { background: white; padding: 25px; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+  .spacer { height: 400px; background: linear-gradient(45deg, #ddd, #bbb); margin: 20px 0; display: flex; align-items: center; justify-content: center; }
+</style>
+</head>
+<body>
+  <h1>My Unoptimized Website</h1>
+  <div class="card">
+    <p>This page has no lazy loading, no minification, and no caching headers. Images load all at once even if they're below the fold.</p>
+  </div>
+  <img src="https://picsum.photos/1200/600?random=1" width="1200" height="600">
+  <div class="spacer">Image 2 (loads immediately)</div>
+  <img src="https://picsum.photos/1200/600?random=2" width="1200" height="600">
+  <div class="spacer">Image 3 (loads immediately)</div>
+  <img src="https://picsum.photos/1200/600?random=3" width="1200" height="600">
+  <div class="spacer">Image 4 (loads immediately)</div>
+  <img src="https://picsum.photos/1200/600?random=4" width="1200" height="600">
+  <div class="card">
+    <p>Scroll down and notice how every image loads right away — that's the problem we're fixing.</p>
+  </div>
+</body>
+</html>
